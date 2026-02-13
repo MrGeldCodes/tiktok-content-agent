@@ -2,6 +2,8 @@
 
 A template for automating TikTok slideshow content with AI. Built on [Clawdbot](https://github.com/clawdbot/clawdbot).
 
+**Inspired by:** [Oliver Henry's](https://x.com/oliverhenry) AI-automated TikTok system — the OG playbook for quality-over-quantity content.
+
 ## What It Does
 
 - Generates 6-slide TikTok slideshows using AI
@@ -14,7 +16,7 @@ A template for automating TikTok slideshow content with AI. Built on [Clawdbot](
 Generate slides → Post draft → Add music manually → Publish → Track → Learn → Repeat
 ```
 
-**Why manual music?** TikTok has no API for adding sounds. Trending audio = 10-100x reach difference.
+**Why manual music?** TikTok has no API for adding sounds. Trending audio = 10-100x reach difference. This is the same workflow Oliver uses — AI handles 95% of the work, human adds the one thing that can't be automated yet.
 
 ## Setup
 
@@ -90,6 +92,11 @@ The system tracks every post:
 - **Flops** (low views) → analyzed in `memory/learnings.md`
 
 Each generation reads memory first, improving over time.
+
+## Inspired By
+
+- [Oliver Henry's "Larry"](https://x.com/oliverhenry) — The OG TikTok automation playbook
+- [Clawdbot](https://github.com/clawdbot/clawdbot) — AI agent framework
 
 ## License
 
