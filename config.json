@@ -1,0 +1,11 @@
+{
+  "niche": "your-niche",
+  "hashtags": ["fyp", "viral"],
+  "hookPatterns": [
+    "Things nobody tells you about {topic}",
+    "Red flags in {topic}",
+    "{number} mistakes people make"
+  ],
+  "imageStyle": "cinematic, moody, atmospheric, no text",
+  "slideCount": 6
+}

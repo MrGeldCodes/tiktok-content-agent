@@ -1,0 +1,16 @@
+{
+  "name": "tiktok-content-agent",
+  "version": "1.0.0",
+  "description": "AI-powered TikTok slideshow automation template",
+  "main": "scripts/generate.js",
+  "scripts": {
+    "generate": "node scripts/generate.js",
+    "post": "node scripts/post-draft.js",
+    "analytics": "node scripts/analytics.js"
+  },
+  "keywords": ["tiktok", "automation", "ai", "content"],
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  }
+}
